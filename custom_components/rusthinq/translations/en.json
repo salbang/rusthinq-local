@@ -418,23 +418,23 @@
       "water_hardness_level": {
         "name": "Water hardness level"
       },
-      "left_front_burner_power_level": {
-        "name": "Left front burner power level"
+      "left_front_burner_set_power_level": {
+        "name": "Left front burner set power level"
       },
-      "left_front_burner_timer_remaining": {
-        "name": "Left front burner timer remaining"
+      "left_front_burner_set_timer": {
+        "name": "Left front burner set timer"
       },
-      "left_rear_burner_power_level": {
-        "name": "Left rear burner power level"
+      "left_rear_burner_set_power_level": {
+        "name": "Left rear burner set power level"
       },
-      "left_rear_burner_timer_remaining": {
-        "name": "Left rear burner timer remaining"
+      "left_rear_burner_set_timer": {
+        "name": "Left rear burner set timer"
       },
-      "right_burner_power_level": {
-        "name": "Right burner power level"
+      "right_burner_set_power_level": {
+        "name": "Right burner set power level"
       },
-      "right_burner_timer_remaining": {
-        "name": "Right burner timer remaining"
+      "right_burner_set_timer": {
+        "name": "Right burner set timer"
       }
     },
     "select": {
